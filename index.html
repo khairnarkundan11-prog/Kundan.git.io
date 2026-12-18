@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kundan Khairnar | Cloud Infrastructure & DevOps Engineer</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --badge-bg: #0284c722;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2.5rem 1rem;
+    }
+    .container { max-width: 900px; margin: 0 auto; }
+    header { margin-bottom: 3rem; border-bottom: 1px solid #334155; padding-bottom: 2.2rem; }
+    .location { color: var(--muted); font-size: 0.9rem; margin-bottom: 0.4rem; }
+    h1 { font-size: 2.6rem; margin-bottom: 0.3rem; letter-spacing: -0.5px; }
+    .subtitle { color: var(--accent); font-size: 1.2rem; font-weight: 600; margin-bottom: 1rem; }
+    .bio { color: var(--muted); max-width: 720px; margin-bottom: 1.6rem; font-size: 1rem; }
+    .btn-group { display: flex; gap: 0.8rem; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      transition: opacity 0.2s;
+    }
+    .btn:hover { opacity: 0.88; }
+    .btn-primary { background: var(--accent); color: #0f172a; }
+    .btn-outline { border: 1px solid #475569; color: var(--text); background: var(--card); }
+    section { margin-bottom: 3rem; }
+    h2 { font-size: 1.45rem; margin-bottom: 1.2rem; color: var(--text); border-left: 4px solid var(--accent); padding-left: 0.75rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(265px, 1fr)); gap: 1.2rem; }
+    .card {
+      background: var(--card);
+      padding: 1.5rem;
+      border-radius: 8px;
+      border: 1px solid #334155;
+    }
+    .card h3 { margin-bottom: 0.5rem; font-size: 1.1rem; color: var(--text); }
+    .card p { color: var(--muted); font-size: 0.93rem; margin-bottom: 1rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+    .tag {
+      background: #0f172a;
+      color: var(--accent);
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      font-size: 0.78rem;
+      font-weight: 500;
+    }
+    .cert-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+    .cert-card {
+      background: var(--badge-bg);
+      border: 1px solid var(--accent);
+      padding: 1rem 1.2rem;
+      border-radius: 8px;
+      font-weight: 600;
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+    .exp-item {
+      background: var(--card);
+      padding: 1.4rem;
+      border-radius: 8px;
+      border: 1px solid #334155;
+      margin-bottom: 1rem;
+    }
+    .exp-header { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.4rem; }
+    .exp-role { font-weight: 700; font-size: 1.08rem; color: var(--text); }
+    .exp-date { color: var(--accent); font-size: 0.88rem; font-weight: 600; }
+    .exp-company { color: var(--muted); font-size: 0.92rem; margin-bottom: 0.6rem; }
+    .exp-desc { color: var(--muted); font-size: 0.92rem; }
+    .skills-list { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+    .skill-pill {
+      background: var(--card);
+      border: 1px solid #334155;
+      padding: 0.45rem 0.95rem;
+      border-radius: 20px;
+      font-size: 0.88rem;
+    }
+    footer { text-align: center; color: var(--muted); font-size: 0.88rem; margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid #334155; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="location">Pune, Maharashtra, India</div>
+      <h1>Kundan Khairnar</h1>
+      <div class="subtitle">Cloud Infrastructure & DevOps Engineer</div>
+      <p class="bio">
+        Cloud Infrastructure & DevOps Engineer with 6+ years of experience managing high-availability Red Hat Linux and OpenStack environments. Proven track record in maintaining 99.9% uptime for mission-critical telecom nodes, automating routine health checks via Bash, and architecting modern CI/CD and containerized workflows.
+      </p>
+      <div class="btn-group">
+        <a href="resume.pdf" class="btn btn-primary" target="_blank">Download Resume (PDF)</a>
+        <a href="mailto:khairnarkundan11@gmail.com" class="btn btn-outline">khairnarkundan11@gmail.com</a>
+        <a href="tel:+918007283743" class="btn btn-outline">+91 80072 83743</a>
+        <a href="https://github.com[yourusername]" class="btn btn-outline" target="_blank">GitHub</a>
+        <a href="https://linkedin.com[your-linkedin-id]" class="btn btn-outline" target="_blank">LinkedIn</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Key Infrastructure & Automation Impact</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Mission-Critical O&M (99.9% Uptime)</h3>
+          <p>Orchestrated operations and maintenance for Intelligent Network (IN) charging nodes (SCP, SDP, IVR) on RedHat OpenStack, enforcing post-maintenance sanity checks to prevent revenue leakage.</p>
+          <div class="tags">
+            <span class="tag">RedHat OpenStack</span>
+            <span class="tag">Linux</span>
+            <span class="tag">High Availability</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Automated Health Checks & Log Management</h3>
+          <p>Engineered automated Bash scripts, cronjobs, and strategic disk/log rotation policies across production nodes to detect anomalies early and prevent peak-traffic crashes.</p>
+          <div class="tags">
+            <span class="tag">Bash Scripting</span>
+            <span class="tag">Zabbix</span>
+            <span class="tag">Automation</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Multi-Vendor RCA & Incident Resolution</h3>
+          <p>Led deep-dive root cause analysis using system logs and SS7/SIGTRAN traces while coordinating 180+ hardware failure resolutions with Nokia, Ericsson, Cisco, Huawei, and Mavenir.</p>
+          <div class="tags">
+            <span class="tag">RCA</span>
+            <span class="tag">UOC / Temip</span>
+            <span class="tag">SLA Management</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <div class="cert-grid">
+        <div class="cert-card">Red Hat Certified System Administrator / Engineer (RHCSA / RHCE)</div>
+        <div class="cert-card">AWS Certified DevOps Engineer</div>
+        <div class="cert-card">Google Cloud Associate Cloud Engineer</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-list">
+        <span class="skill-pill">Red Hat Linux (RHEL)</span>
+        <span class="skill-pill">RedHat OpenStack</span>
+        <span class="skill-pill">AWS DevOps</span>
+        <span class="skill-pill">Kubernetes</span>
+        <span class="skill-pill">Terraform</span>
+        <span class="skill-pill">Jenkins & GitLab CI/CD</span>
+        <span class="skill-pill">KVM & OpenVZ Virtualization</span>
+        <span class="skill-pill">Zabbix, UOC & Temip</span>
+        <span class="skill-pill">Bash Scripting & Cron</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="exp-item">
+        <div class="exp-header">
+          <span class="exp-role">FM Cloud Engineer / SM Amdocs Engineer (Charging Operations)</span>
+          <span class="exp-date">03/2022 – Present</span>
+        </div>
+        <div class="exp-company">VodafoneIdea Ltd. • Pune, India</div>
+        <div class="exp-desc">Manage RedHat OpenStack cloud VMs, storage, networking, and mission-critical IN nodes with 99.9% uptime, SLA incident resolution, and automated health checks.</div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-header">
+          <span class="exp-role">Technical Support Engineer</span>
+          <span class="exp-date">07/2021 – 03/2022</span>
+        </div>
+        <div class="exp-company">Serverwala Cloud Data Centers Pvt. Ltd. • Nashik, India</div>
+        <div class="exp-desc">Configured VPS and dedicated Linux servers, managed server migrations, Acronis backups, cPanel/WHM, and Zabbix performance monitoring.</div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-header">
+          <span class="exp-role">Technical Support Executive</span>
+          <span class="exp-date">08/2019 – 10/2020</span>
+        </div>
+        <div class="exp-company">MIPIT Technologies Pvt. Ltd. • Nashik, India</div>
+        <div class="exp-desc">Monitored and troubleshot Linux shared, VPS, and dedicated hosting environments and managed ticket escalations.</div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-header">
+          <span class="exp-role">Linux System Administrator</span>
+          <span class="exp-date">07/2018 – 08/2019</span>
+        </div>
+        <div class="exp-company">HOH TechLabs Pvt. Ltd. • Nashik, India</div>
+        <div class="exp-desc">Handled Level-1 cloud infrastructure monitoring, cPanel server administration, website backups, and developer technical support.</div>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Kundan Khairnar • B.E. Computer Engineering (2018) • Built for Cloud & DevOps Roles
+    </footer>
+  </div>
+</body>
+</html>
